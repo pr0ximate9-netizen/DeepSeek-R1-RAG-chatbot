@@ -22,3 +22,6 @@ chroma_store/
 # 모델 캐시
 *.bin
 *.safetensors
+
+# 용량 제한 데이터
+data/OneNYC_2050_Strategic_Plan.pdf의 사본
